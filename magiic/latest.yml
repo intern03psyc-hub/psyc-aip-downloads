@@ -1,8 +1,8 @@
-version: 1.0.17
+version: 1.0.19
 files:
-  - url: https://github.com/intern03psyc-hub/psyc-aip-downloads/releases/download/desktop-magiic-v1.0.17/MAGIIC-SIP-Setup.exe
-    sha512: gDJHBO5+nQUgFqTt5Wj2+q77hmSO70dSxwMxmNqYbLMyGXzDbwKkuMVk3+POd4WfFy42pYBcFlVVG6DWM9Pa/w==
-    size: 263217341
-path: https://github.com/intern03psyc-hub/psyc-aip-downloads/releases/download/desktop-magiic-v1.0.17/MAGIIC-SIP-Setup.exe
-sha512: gDJHBO5+nQUgFqTt5Wj2+q77hmSO70dSxwMxmNqYbLMyGXzDbwKkuMVk3+POd4WfFy42pYBcFlVVG6DWM9Pa/w==
-releaseDate: '2026-12-04T12:54:41.630Z'
+  - url: https://github.com/intern03psyc-hub/psyc-aip-downloads/releases/download/desktop-magiic-v1.0.19/MAGIIC-SIP-Setup.exe
+    sha512: vxSwTzSlfHBSjSsRyVNEcZvb1pk5/pksLMM0MKCb4bPilAhjlIUrpspSSxJLlPuPHhmvQb1KYAFMe+NdAU1YaQ==
+    size: 284922748
+path: https://github.com/intern03psyc-hub/psyc-aip-downloads/releases/download/desktop-magiic-v1.0.19/MAGIIC-SIP-Setup.exe
+sha512: vxSwTzSlfHBSjSsRyVNEcZvb1pk5/pksLMM0MKCb4bPilAhjlIUrpspSSxJLlPuPHhmvQb1KYAFMe+NdAU1YaQ==
+releaseDate: '2026-12-16T05:12:53.611Z'
